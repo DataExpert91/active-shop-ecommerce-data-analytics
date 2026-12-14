@@ -1,4 +1,4 @@
-# ActiveShop — E-commerce Data Analytics Project
+# ActiveShop - E-commerce Data Analytics Project
 
 An end-to-end data analytics project focused on e-commerce business performance, customer behavior, marketing effectiveness, and checkout conversion.
 
