@@ -73,7 +73,7 @@ The analysis focuses on:
 
 ### Apache Superset Dashboard
 
-![ActiveShop Dashboard](images/superset_dashboard.png)
+![ActiveShop Dashboard](images/superset/superset_dashboard.png)
 
 ### Streamlit Application
 
@@ -276,3 +276,29 @@ Based on the analysis, the following actions could help improve ActiveShop's bus
 6. **Consider Implementing the New Checkout Page**
    - The A/B test showed a statistically significant improvement in conversion for Group B.
    - Consider implementing the new checkout page for all users and continue monitoring conversion rates after deployment.
+
+   ## Project Screenshots
+
+### Streamlit Application
+
+| Overview | Sales |
+|---|---|
+| ![Overview](images/streamlit/overview.png) | ![Sales](images/streamlit/sales.png) |
+
+| Customers & Marketing | A/B Test |
+|---|---|
+| ![Customers and Marketing](images/streamlit/customers_marketing.png) | ![A/B Test](images/streamlit/ab_test.png) |
+
+### Apache Superset Dashboard
+
+![Apache Superset Dashboard](images/superset/superset_dashboard.png)
+
+### Python Data Analysis
+
+| Monthly Revenue | Category Performance |
+|---|---|
+| ![Monthly Revenue](images/python_analysis/monthly_revenue.png) | ![Category Performance](images/python_analysis/category_performance.png) |
+
+| Regional Revenue | Top 5 Products by Revenue |
+|---|---|
+| ![Regional Revenue](images/python_analysis/regional_revenue.png) | ![Top 5 Products](images/python_analysis/top_5_products_by_revenue.png) |
