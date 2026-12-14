@@ -75,6 +75,12 @@ The analysis focuses on:
 
 ![ActiveShop Dashboard](images/superset_dashboard.png)
 
+### Streamlit Application
+
+Explore the interactive multi-page dashboard:
+
+[Open ActiveShop Streamlit App](https://active-shop-ecommerce-data-analytics.streamlit.app/)
+
 ## Repository Structure
 
 ```text
